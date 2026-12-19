@@ -18,10 +18,10 @@ Cada sub-repositorio es un repositorio Git independiente:
 | `specs/`    | Store de especificaciones (OpenSpec)                  | OpenSpec, spec-driven                    |
 | `private/`  | Credenciales, certificados y material sensible        | ⚠️ Solo lectura                          |
 
-## Fuente de verdad: el store `specs`
+## Fuente de verdad: el store `turnoclase-specs`
 
-Los requisitos funcionales del proyecto viven en el [store standalone `specs/`](./specs)
-(`openspec show "<capability>" --type spec --store specs`). Cada sub-repositorio mantiene su propio
+Los requisitos funcionales del proyecto viven en el [store standalone `turnoclase-specs`](./specs)
+(`openspec show "<capability>" --type spec --store turnoclase-specs`). Cada sub-repositorio mantiene su propio
 `AGENTS.md` (stack, comandos, estructura) que referencia los specs de los que depende.
 
 ## Infraestructura común

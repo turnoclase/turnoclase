@@ -8,9 +8,9 @@ los agentes de IA (GitHub Copilot, etc.) al trabajar en este repositorio.
 Aplicación que facilita a los profesores organizar la resolución de preguntas durante una clase permitiendo que los
 alumnos pidan su turno y sean atendidos de uno en uno.
 
-## Fuente de verdad: el store `specs`
+## Fuente de verdad: el store `turnoclase-specs`
 
-El comportamiento funcional del proyecto vive en el **store standalone `specs/`** (registrado en la máquina del agente).
+El comportamiento funcional del proyecto vive en el **store standalone `turnoclase-specs`** (carpeta `specs/`) (registrado en la máquina del agente).
 
 - `openspec/specs/<capability>/spec.md` contiene los requisitos y escenarios de cada funcionalidad; **la spec manda**.
 - `openspec/changes/` contiene las propuestas de cambio (planes).
@@ -18,12 +18,12 @@ El comportamiento funcional del proyecto vive en el **store standalone `specs/`*
 El catálogo de capacidades vive en `openspec/specs/` del store. Cada sub-repositorio mantiene su propio `AGENTS.md`
 como guía operativa (stack, comandos, estructura, commits) que referencia los specs de los que depende.
 
-Comandos útiles (usar `--store specs` para ejecutarse desde cualquier directorio):
+Comandos útiles (usar `--store turnoclase-specs` para ejecutarse desde cualquier directorio):
 
 ```bash
-openspec list --specs --store specs                 # Catálogo de capacidades
-openspec show "<capability>" --type spec --store specs   # Un spec completo
-openspec show "<change>" --store specs               # Una propuesta en curso
+openspec list --specs --store turnoclase-specs   # Catálogo de capacidades
+openspec show "<capability>" --type spec --store turnoclase-specs   # Un spec completo
+openspec show "<change>" --store turnoclase-specs      # Una propuesta en curso
 ```
 
 ## Estructura del repositorio
